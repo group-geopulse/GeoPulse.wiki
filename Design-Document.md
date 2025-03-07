@@ -1,6 +1,3 @@
-# Design Document
-
-
 ## 1. Considerations
 
 
