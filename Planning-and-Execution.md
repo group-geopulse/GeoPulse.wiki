@@ -1,0 +1,2 @@
+This should contain two gantt charts: the initial planning, and what actually ended up happening.
+The text in this section should be a reflection of why there was any different between them, or a reflection on why it was the right choice of planning in case they are exactly the same.
