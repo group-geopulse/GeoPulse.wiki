@@ -26,9 +26,9 @@
     <li>
       Introduction
       <ul>
-        <li><a href="#">Vision Document</a></li>
-        <li><a href="#">Background Research</a></li>
-        <li><a href="#">User Manual and FAQs</a></li>
+        <li><a href="https://github.com/group-geopulse/GeoPulse/wiki/Vision-Document">Vision Document</a></li>
+        <li><a href="https://github.com/group-geopulse/GeoPulse/wiki/Background-Research">Background Research</a></li>
+        <li><a href="https://github.com/group-geopulse/GeoPulse/wiki/User-Manual-and-FAQs">User Manual and FAQs</a></li>
       </ul>
     </li>
     <br>
@@ -72,8 +72,9 @@
 <br>
 <li>Project Management & Future Work
       <ul>
-        <li><a href="#">Team and Development Strategy</a></li>
-        <li><a href="#">Challenges & Solutions</a></li>
+        <li><a href="https://github.com/group-geopulse/GeoPulse/wiki/Team-Management">Team Management</a></li>
+        <li><a href="https://github.com/group-geopulse/GeoPulse/wiki/Challenges-Faced-and-Solutions">Challenges & Solutions</a></li>
+        <li><a href="https://github.com/group-geopulse/GeoPulse/wiki/Reflection">Reflection</a></li>
         <li><a href="#">Future Improvements</a></li>
       </ul>
     </li>
